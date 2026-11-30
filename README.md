@@ -11,6 +11,7 @@
 ## Web 安全
 
 - **[portswigger-notes](https://github.com/tieqianhao/portswigger-notes)** — PortSwigger Web Security Academy 学习笔记，30+ 实验逐篇记录原理与 payload。
+- **[cve-labs](https://github.com/tieqianhao/cve-labs)** — 经典 CVE 复现实战实验室：Shiro-550 / Log4Shell / Fastjson / Spring4Shell 四个校招高频漏洞，每个含 Docker 靶标、手写利用脚本（payload 构造逻辑有单元测试）、原理逐层拆解、修复对比与 WAF/日志检测规则。
 - **[flask-vuln-lab](https://github.com/tieqianhao/flask-vuln-lab)** — Web 安全课程靶场：Flask 用户管理系统，从 21 个漏洞到完全修复的完整攻防对照。
 
 ## AI 与内容风控
