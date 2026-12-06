@@ -2,7 +2,7 @@
 
 四川大学网络空间安全专业 2028 届本科在读。求职方向：**渗透测试 / 安全服务 / 安全研发**，对游戏安全与内容安全方向有持续积累。
 
-三条主线，全部开源、全部可当场复现：
+四条主线，全部开源、全部可当场复现：
 
 ## 二进制漏洞利用
 
@@ -27,6 +27,22 @@
 - **[pentest-report-generator](https://github.com/tieqianhao/pentest-report-generator)** — 渗透测试报告生成器：一份 Markdown 渲染出企业级 HTML/DOCX/PDF 交付件（封面、目录、风险徽章、证据块），`example/` 附完整真实报告样例。
 - **[mini-vulnscan](https://github.com/tieqianhao/mini-vulnscan)** — 零依赖 Web 漏洞扫描器（纯标准库）：同源爬虫 + 指纹 + SQLi 报错/布尔双探针 + 反射 XSS + 目录爆破 + 安全头检查，MD/HTML 报告输出；`example/` 附对真实靶场的实测报告。
 - **[sec-interview-bank](https://github.com/tieqianhao/sec-interview-bank)** — 安全岗位面试题库（300 题，持续更新）：按渗透 / 安服应急 / 安全研发 / 游戏安全四大方向分类，每题含答案、追问链与踩坑点，CI 校验格式与题数，附关键词检索工具。
+
+## 一条完整的能力链条
+
+以下五个项目不是零散练习，而是从「发现漏洞 → 验证利用 → 交付报告 → 沉淀面试 → 探索前沿」的一条完整安全工程链条，每一个都可独立运行、当场复现：
+
+```
+  cve-labs          复现真实漏洞，搞懂「为什么能打、怎么验证、怎么修、怎么防」
+     ↓
+  mini-vulnscan     把手工验证变成自动化发现能力
+     ↓
+  pentest-report-generator  把发现与证据收敛成企业级交付件
+     ↓
+  sec-interview-bank        把整套方法论沉淀为可复述的面试知识
+     ↓
+  llm-vuln-eval     向前沿探索：LLM 能否替代人做漏洞检测，实测其边界
+```
 
 ## 联系
 
