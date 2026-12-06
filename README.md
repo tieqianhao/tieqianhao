@@ -16,6 +16,7 @@
 
 ## AI 与内容风控
 
+- **[llm-vuln-eval](https://github.com/tieqianhao/llm-vuln-eval)** — LLM 漏洞检测可复现评测：用真实 LLM API 在 NIST Juliet 基准上做提示词工程对照，复现三篇论文方法（函数级二分类、反标签泄漏、函数对一致性分析），实测发现裸提示词存在多数类偏置、思维链显著提升区分能力。零依赖、缓存固化、一条命令复现。
 - **[aigc-forensics](https://github.com/tieqianhao/aigc-forensics)** — 多信号融合的 AIGC 图像取证检测器：免训练、可解释，15 个测试样本判定完全分离，提供 CLI / JSON / Web 三种用法。
 - **[raven](https://github.com/tieqianhao/raven)** — 游戏 / 二次元社区黑产内容风控：对抗性归一化 + 字符级模型 + 分级处置。
 - **[FUSED](https://github.com/tieqianhao/FUSED)** — ICME 2026 论文复现：SparseViT 取证分支，用于 AI 图像修复检测。
